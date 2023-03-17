@@ -30,3 +30,7 @@ Output Statistics
 
 Output Grade Profile
 ![2023-03-17 (11)](https://user-images.githubusercontent.com/115016177/225922366-2a02ba1d-f6ca-4077-8206-7f3365f889c1.png)
+
+Design
+
+![IMG_0006](https://user-images.githubusercontent.com/115016177/225934843-4481da55-8723-4022-ac0e-01104ceb63e2.jpg)
